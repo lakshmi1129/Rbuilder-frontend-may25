@@ -1,0 +1,19 @@
+#bg1{
+    background-image: url("https://cdn.mos.cms.futurecdn.net/WPVVAy8j35LPtKCDg4cSAG.jpg");
+    height: 600px;
+    width: 100%;
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: top;
+}
+.innerBox{
+    background-color: rgba(245, 245, 220, 0.411);
+}
+#bg2{
+    background-image: url("https://images.ctfassets.net/pdf29us7flmy/2nNKwixurahP5geotvqxN5/0b31c77f51eedfaf9bef98b72e08b69b/WFH_Working_Remotely_person_working_talking_on_mobile_with_laptop_-gettyperp-.jpg?w=720&q=100&fm=jpg");
+    height: 500px;
+    width: 100%;
+    background-size: cover;
+    background-attachment: fixed;
+
+}
